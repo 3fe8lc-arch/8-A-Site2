@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Sınıf Sosyal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginScreen" class="overlay">
+    <div class="loginBox">
+        <h2>Hoşgeldin!</h2>
+        <input type="text" id="userName" placeholder="İsim Soyisim">
+        <button id="loginBtn">Giriş Yap</button>
+    </div>
+</div>
+
+<div id="mainSite" style="display:none;">
+    <div class="container">
+
+        <div class="chat">
+            <h2>Canlı Chat</h2>
+            <div id="messages"></div>
+            <input id="msgInput" placeholder="Mesaj yaz...">
+            <button id="sendBtn">Gönder</button>
+        </div>
+
+        <div class="content">
+            <h2>Paylaşımlar</h2>
+            <input type="file" id="fileInput" accept="image/*,video/*">
+            <button id="uploadBtn">Yükle</button>
+            <div id="posts"></div>
+        </div>
+
+    </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
